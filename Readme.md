@@ -5,4 +5,5 @@ This is the project in which i learn abount react projects so today we learn abo
 
 <!-- some discussion about virtual DOM  -->
 we cant use virtual DOM in todays scenerio 
-
+not need to do updation of ui instentinously 
+ <!-- props and tailwind CSS in react  -->
